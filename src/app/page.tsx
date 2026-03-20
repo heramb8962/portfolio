@@ -1,5 +1,6 @@
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
+import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/Projects";
 import { Experience } from "@/components/sections/Experience";
 import { Education } from "@/components/sections/Education";
@@ -14,6 +15,7 @@ export default function Home() {
       <div className="relative z-10 flex flex-col gap-24 md:gap-32 pb-24">
         <Hero />
         <About />
+        <Skills />
         <Projects />
         <Experience />
         <Education />
