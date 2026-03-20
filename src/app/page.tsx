@@ -1,0 +1,24 @@
+import { Hero } from "@/components/sections/Hero";
+import { About } from "@/components/sections/About";
+import { Projects } from "@/components/sections/Projects";
+import { Experience } from "@/components/sections/Experience";
+import { Education } from "@/components/sections/Education";
+import { Contact } from "@/components/sections/Contact";
+import { AnimatedBackground } from "@/components/AnimatedBackground";
+
+export default function Home() {
+  return (
+    <main className="relative min-h-screen overflow-hidden">
+      <AnimatedBackground />
+      
+      <div className="relative z-10 flex flex-col gap-24 md:gap-32 pb-24">
+        <Hero />
+        <About />
+        <Projects />
+        <Experience />
+        <Education />
+        <Contact />
+      </div>
+    </main>
+  );
+}
