@@ -1,7 +1,6 @@
 "use client";
 
 import { SectionWrapper } from "@/components/SectionWrapper";
-import { MagneticButton } from "@/components/ui/MagneticButton";
 import { Mail, Github, Linkedin, Send } from "lucide-react";
 import { useForm } from "react-hook-form";
 
@@ -99,13 +98,13 @@ export const Contact = () => {
               {errors.message && <span className="text-red-500 text-xs pl-1">Message is required</span>}
             </div>
 
-            <MagneticButton 
+            <button 
               disabled={isSubmitting}
               type="submit" 
-              className="w-full bg-primary hover:bg-primary-dark text-white py-3 mt-4 flex items-center justify-center gap-2"
+              className="w-full bg-primary hover:bg-primary-dark text-background font-medium rounded-lg py-3 mt-4 flex items-center justify-center gap-2 transition-all active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
             >
               {isSubmitting ? "Sending..." : "Send Message"} <Send className="w-4 h-4" />
-            </MagneticButton>
+            </button>
           </form>
 
         </div>

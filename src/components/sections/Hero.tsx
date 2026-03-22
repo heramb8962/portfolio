@@ -59,12 +59,12 @@ export const Hero = () => {
           transition={{ duration: 0.5, delay: 0.5 }}
         >
           <Link href="#projects">
-            <MagneticButton className="bg-primary hover:bg-primary-dark text-white px-8 py-4 gap-2">
+            <MagneticButton className="bg-primary hover:opacity-90 text-background px-8 py-4 gap-2 font-medium">
               View Projects <ArrowRight className="w-4 h-4" />
             </MagneticButton>
           </Link>
           <a href="/resume.pdf" download="Heramb_Pandey_Resume.pdf">
-            <MagneticButton className="bg-secondary/10 hover:bg-secondary/20 text-secondary border border-secondary/20 px-8 py-4 gap-2">
+            <MagneticButton className="bg-secondary/10 hover:bg-secondary/20 text-foreground border border-secondary/20 px-8 py-4 gap-2 font-medium">
               <Download className="w-4 h-4" /> Resume
             </MagneticButton>
           </a>

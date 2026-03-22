@@ -4,6 +4,7 @@ import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/Projects";
 import { Experience } from "@/components/sections/Experience";
 import { Education } from "@/components/sections/Education";
+import { CodingProfiles } from "@/components/sections/CodingProfiles";
 import { Contact } from "@/components/sections/Contact";
 import { AnimatedBackground } from "@/components/AnimatedBackground";
 
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <About />
         <Skills />
+        <CodingProfiles />
         <Projects />
         <Experience />
         <Education />

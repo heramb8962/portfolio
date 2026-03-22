@@ -12,6 +12,7 @@ const projects = [
     tags: ["Spring Boot", "Spring Security", "JPA", "MySQL", "JWT"],
     github: "https://github.com/heramb8962/cloudguard",
     live: "#",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2000&auto=format&fit=crop",
   },
   {
     title: "Student Performance Clustering",
@@ -20,6 +21,7 @@ const projects = [
     tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "K-Means"],
     github: "https://github.com/heramb8962/student-performance-clustering2",
     live: "#",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2000&auto=format&fit=crop",
   },
   {
     title: "SAVIOUR",
@@ -28,6 +30,7 @@ const projects = [
     tags: ["CNN", "MediaPipe", "Whisper AI", "OpenCV"],
     github: "https://github.com/heramb8962/Saviour-smart-road-safety-system",
     live: "#",
+    image: "/images/saviour_car.png",
   },
   {
     title: "PROMETHEUS",
@@ -36,6 +39,7 @@ const projects = [
     tags: ["Flask", "OpenAI API", "Python"],
     github: "https://github.com/heramb8962/Prometheus-the-career_chatbot",
     live: "#",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=2000&auto=format&fit=crop",
   },
 ];
 
@@ -52,8 +56,12 @@ export const Projects = () => {
 
         <div className="grid md:grid-cols-2 gap-6 relative">
           {projects.map((project, idx) => (
-            <TiltCard key={idx} className="flex flex-col h-full">
-              <div className="flex-1 space-y-4">
+            <TiltCard key={idx} className="flex flex-col h-full overflow-hidden p-0">
+              <div 
+                className="w-full h-48 sm:h-56 bg-cover bg-center border-b border-border/50 transition-transform duration-500 hover:scale-105"
+                style={{ backgroundImage: `url(${project.image})` }}
+              />
+              <div className="flex-1 flex flex-col p-6 space-y-4 bg-background/50">
                 <div className="flex justify-between items-start">
                   <h3 className="text-xl font-bold text-foreground">{project.title}</h3>
                   <div className="flex gap-2">
